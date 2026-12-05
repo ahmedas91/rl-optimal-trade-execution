@@ -204,6 +204,3 @@ Real volume regimes are much less persistent than in the synthetic model, and ye
 12. Almgren, R., Thum, C., Hauptmann, E., & Li, H. (2005). Direct estimation of equity market impact. *Risk*, 18(7), 58–62.
 13. Aroussi, R. *yfinance: Download market data from Yahoo! Finance's API*. https://github.com/ranaroussi/yfinance
 
-## Use of generative AI
-
-Claude (Anthropic, through Claude Code) assisted with drafting the code, checks, figures, commentary and README on November 17–18, 2026, using the group's project proposal. Claude (Anthropic, in claude.ai) also assisted on December 4, 2026 with the perfect-foresight benchmark, the sensitivity grid, the Q-learning comparison, the related README and notebook text, and `presentation_notes.md`. On December 5, 2026 it assisted with the market-data extension in section 16, and with reorganizing the notebook and this README into three parts.
